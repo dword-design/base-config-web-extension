@@ -32,7 +32,7 @@
     "@dword-design/base": "^16.2.1",
     "@dword-design/depcheck-parser-sass": "^6.0.3",
     "@dword-design/stylelint-config": "^5.0.2",
-    "@semantic-release/exec": "^7.1.0",
+    "@semantic-release/exec": "^8.0.0",
     "@wxt-dev/module-vue": "^1.0.3",
     "depcheck-bin-name": "^3.0.0",
     "depcheck-package-name": "^5.0.0",
